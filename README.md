@@ -1,10 +1,10 @@
 ![Nudrat Abbas Banner](https://github.com/NudratDS/NudratDS/blob/main/WhatsApp%20Image%202026-11-18%20at%204.40.54%20PM%20(1).jpeg?raw=true)
 
-<h1 align="center">Hi, I'm Nudrat Abbas.</h1>
+<h1 align="center">Nudrat Abbas</h1>
 
 <p align="center">
-  <b>Research · Writing · Data</b><br>
-  Turning messy information, open data, and policy questions into clear evidence people can actually use.
+  <b>Healthcare AI Researcher</b><br>
+  Kaggle Datasets GM #4 Globally · Custom Medical Datasets · Clinical ML · Research Writing
 </p>
 
 <p align="center">
@@ -21,43 +21,51 @@
 
 ---
 
-## A Little About Me
+## About
 
-I'm a 21-year-old researcher, writer, and **Kaggle Datasets Grandmaster (Top 4 globally)** who loves digging into complex topics, checking the numbers, and turning raw information into work that drives real decisions.
+I am a Healthcare AI Researcher specializing in the design of high-quality medical and public-health datasets, clinical machine learning models, and rigorous research writing.
 
-My focus sits at the intersection of **research, dataset curation, and evidence-based writing**—with a deep commitment to **child rights**, **public health**, and **social impact**. Whether I'm building a structured dataset from scratch or synthesizing policy literature, I care about clarity, rigor, and work that holds up under scrutiny.
+As a **Kaggle Datasets Master ranked #4 globally**, I focus on building clean, well-documented, and reproducible datasets that support real analysis and decision-making. My work sits at the intersection of healthcare data science, applied AI, and evidence-based research.
 
-> *Good research doesn't just collect facts—it makes hard questions easier to answer and easier to act on.*
+I prioritize clarity, methodological rigor, source verification, and outputs that can be trusted by researchers, practitioners, and organizations working in health and social impact.
 
 ---
 
-## What I Work On
+## Core Focus
 
-### 📊 Custom Datasets & Open Knowledge
-- Sourcing, structuring, and cleaning messy real-world and domain datasets
-- Designing clear schemas, metadata, and thorough documentation for reproducible research
-- Publishing open datasets for public health, policy, and analytical exploration
+### Healthcare AI Research
+- Healthcare AI research & analysis
+- Literature reviews and evidence synthesis
+- Research writing and technical documentation
 
-### 📝 Research & Policy Writing
-- Evidence synthesis, literature reviews, and secondary research
-- Policy briefs, analytical reports, and structured long-form articles
-- Translating dense technical or academic findings into clear, readable prose
+### Healthcare Data Science
+- Custom healthcare and medical dataset development
+- Data cleaning, structuring, and documentation
+- Medical data analytics and visualization
 
-### 🌍 Impact & Domain Focus
-- **Child Rights & Child Protection** — equitable outcomes, safety, and policy evidence
-- **Public Health & Health Systems** — population trends, access, and data-informed care
-- **Global Development & Evidence-Based Policy** — actionable insights for mission-driven teams
+### Healthcare AI Solutions
+- Clinical machine learning models
+- Healthcare AI automation
+- Healthcare NLP and LLM applications
+
+---
+
+## Selected Work
+
+- **Clinical No-Show Prediction System** — Predictive modeling on 110,000+ appointments using XGBoost, LightGBM, and SHAP for care-team decision support
+- Custom dataset design and documentation focused on usability, reproducibility, and analytical readiness
+- Research and analytical writing that translates complex health and policy data into clear, actionable insights
 
 ---
 
 ## Snapshot
 
-| Focus Area | Highlights |
+| Area | Details |
 | :--- | :--- |
-| **Kaggle Datasets** | Top 4 globally · Custom dataset design, cleaning & documentation |
-| **Research & Writing** | Policy briefs · Literature reviews · Analytical & technical writing |
-| **Core Causes** | Child Rights · Public Health · Global Development & Social Impact |
-| **Standards & Ethics** | HIPAA Certified · Source verification · Reproducible workflows |
+| **Kaggle Ranking** | Datasets GM · #4 globally |
+| **Primary Domain** | Healthcare AI · Medical & Public Health Data |
+| **Core Strengths** | Custom dataset development · Clinical ML · Research writing |
+| **Standards** | HIPAA-aware workflows · Source verification · Reproducible methods |
 
 ---
 
@@ -67,24 +75,26 @@ My focus sits at the intersection of **research, dataset curation, and evidence-
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
 ---
 
-## Let's Connect
+## Let’s Work Together
 
-Always down to collaborate with researchers, writers, analysts, NGOs, and builders working on **child rights**, **public health**, **policy**, or **open data**.
+I collaborate with researchers, health organizations, data teams, and mission-driven projects that need reliable healthcare datasets, clinical modeling, or high-quality research writing.
 
 - 🌐 **Portfolio:** [nudratds.github.io](https://nudratds.github.io)
 - 💼 **LinkedIn:** [nudrat-abbas-664378324](https://www.linkedin.com/in/nudrat-abbas-664378324/)
 - 📦 **Kaggle:** [kaggle.com/nudratabbas](https://www.kaggle.com/nudratabbas)
+- ✉️ **Email:** datamindservices@gmail.com
+
+Open to custom dataset commissions, research collaborations, and applied Healthcare AI projects.
 
 ---
 
 <p align="center">
   <i>Every claim cited. Every number checked.</i><br><br>
-  <b>Building towards the UN. 🌍</b><br><br>
   <img src="https://komarev.com/ghpvc/?username=NudratDS&color=800020&style=flat-square" alt="Profile Views"/>
 </p>
