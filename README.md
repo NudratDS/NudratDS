@@ -88,7 +88,6 @@ I collaborate with researchers, health organizations, data teams, and mission-dr
 - 🌐 **Portfolio:** [nudratds.github.io](https://nudratds.github.io)
 - 💼 **LinkedIn:** [nudrat-abbas-664378324](https://www.linkedin.com/in/nudrat-abbas-664378324/)
 - 📦 **Kaggle:** [kaggle.com/nudratabbas](https://www.kaggle.com/nudratabbas)
-- ✉️ **Email:** datamindservices@gmail.com
 
 Open to custom dataset commissions, research collaborations, and applied Healthcare AI projects.
 
