@@ -25,7 +25,7 @@
 
 I am a Healthcare AI Researcher specializing in the design of high-quality medical and public-health datasets, clinical machine learning models, and rigorous research writing.
 
-As a **Kaggle Datasets Master ranked #4 globally**, I focus on building clean, well-documented, and reproducible datasets that support real analysis and decision-making. My work sits at the intersection of healthcare data science, applied AI, and evidence-based research.
+As a **Kaggle Dataset GM ranked #4 globally**, I focus on building clean, well-documented, and reproducible datasets that support real analysis and decision-making. My work sits at the intersection of healthcare data science, applied AI, and evidence-based research.
 
 I prioritize clarity, methodological rigor, source verification, and outputs that can be trusted by researchers, practitioners, and organizations working in health and social impact.
 
